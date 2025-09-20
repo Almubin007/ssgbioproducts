@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>SSG Bio Products & Spirits — Home</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <!-- Favicon -->
+    <link href="img/biologo.png" rel="icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Open+Sans&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Icon Fonts -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Bootstrap & Main CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- Custom Page Styles -->
+    <style>
+        /* Brand logo text */
+        .brand-logo-text {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: 1.9rem;
+            letter-spacing: 1px;
+            color: #343820;
+            text-transform: uppercase;
+        }
+
+        /* Navbar */
+        .navbar-nav .nav-link {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: #ffffff !important;
+            letter-spacing: 0.5px;
+        }
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: #ffeb3b !important;
+        }
+
+        /* Rice Section */
+        .rice-section {
+            max-width: 1100px;
+            margin: 50px auto;
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            padding: 20px;
+        }
+        .image-box {
+            flex: 1;
+        }
+        .image-box img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+            transition: transform 0.5s ease, opacity 0.5s ease;
+        }
+        .info-box {
+            flex: 1;
+        }
+        .info-box h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #4b2e1d;
+        }
+        .info-box p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .info-box ul {
+            list-style: none;
+            padding: 0;
+        }
+        .info-box li {
+            margin: 10px 0;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+        }
+        .info-box li::before {
+            content: "🌿";
+            margin-right: 8px;
+            color: green;
+        }
+
+        /* Tabs */
+        .tabs {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .tab-btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 30px;
+            background: #eee;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .tab-btn.active {
+            background: #fcd34d;
+            color: #111;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transform: translateY(-3px);
+        }
+        .tab-btn:hover {
+            background: #ffe58f;
+        }
+
+        /* Responsive */
+        @media(max-width: 900px) {
+            .rice-section {
+                flex-direction: column;
+            }
+        }
+
+        /* Utility */
+        .no-wrap {
+            white-space: nowrap;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+
+    <!-- Topbar -->
+    <div class="container-fluid top-bar wow fadeIn" data-wow-delay="0.1s">
+        <div class="row align-items-center h-100">
+            <div class="col-lg-4 text-center text-lg-start">
+                <a href="index.html" class="d-flex align-items-center">
+                    <img src="img/biologo.png" alt="SSG Bio Logo" style="height:90px; margin-right:12px;">
+                    <h1 class="m-0 brand-logo-text">SSG Bio Products & Spirits</h1>
+                </a>
+            </div>
+            <div class="col-lg-8 d-none d-lg-block">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="d-flex justify-content-end">
+                            <div class="flex-shrink-0 btn-square bg-primary"><i class="fa fa-phone-alt text-dark"></i></div>
+                            <div class="ms-2">
+                                <h6 class="mb-0" style="color: #9f011f;">Call Us</h6>
+                                <span class="text-green">72009 52546</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="d-flex justify-content-end">
+                            <div class="flex-shrink-0 btn-square bg-primary"><i class="fa fa-envelope-open text-dark"></i></div>
+                            <div class="ms-2">
+                                <h6 class="mb-0" style="color: #9f011f;">Mail Us</h6>
+                                <span class="text-black">info@ssgbioproducts.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="d-flex justify-content-end">
+                            <div class="flex-shrink-0 btn-square bg-primary"><i class="fa fa-map-marker-alt text-dark"></i></div>
+                            <div class="ms-2">
+                                <h6 class="mb-0" style="color: #9f011f;">Address</h6>
+                                <span class="text-black">Ashok Nagar, Bengaluru, Karnataka - 560025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="container-fluid px-0 wow fadeIn" data-wow-delay="0.1s" style="background-color: #343820;">
+        <div class="nav-bar">
+            <nav class="navbar navbar-expand-lg navbar-dark px-4 py-lg-0" style="background-color: #9f011f;">
+                <h4 class="d-lg-none m-0">Menu</h4>
+                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav me-auto">
+                        <a href="index.html" class="nav-item nav-link active">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <a href="donation.html" class="nav-item nav-link">Products</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Imports & Exports</a>
+                            <div class="dropdown-menu bg-light m-0" style="font-family: 'Montserrat', sans-serif;">
+                                <a href="agrocom.html" class="dropdown-item">Agro Commodities</a>
+                                <a href="feature.html" class="dropdown-item">Foods</a>
+                                <a href="beverages.html" class="dropdown-item">Beverages</a>
+                                <a href="biospirits.html" class="dropdown-item">Bio Spirits</a>
+                            </div>
+                        </div>
+                        <a href="event.html" class="nav-item nav-link">Certifications</a>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <div class="d-none d-lg-flex ms-auto">
+                        <a class="btn btn-square btn-dark ms-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-dark ms-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-dark ms-2" href=""><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <div class="container-fluid page-header py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container text-center py-4">
+            <h1 class="display-3 animated slideInDown">Agro Commodities</h1>
+            <nav aria-label="breadcrumb animated slideInDown">
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Agro Commodities</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Intro Section -->
+    <div class="container-fluid py-5">
+        <div class="container text-center">
+            <div class="text-center mx-auto wow zoomIn" data-wow-delay="0.1s" style="max-width: 500px;">
+                <h1 class="display-6 mb-5 no-wrap px-3">Commodities that we deal in</h1>
+            </div>
+            <p class="premium-paragraph mt-5">
+                At SSG Bio Products & Spirits Pvt. Ltd., we are committed to delivering premium-quality agro commodities that meet the highest global standards. Our products are carefully sourced, processed, and packaged to ensure purity, freshness, and superior taste. Whether for culinary excellence, health benefits, or industrial applications, our offerings bring authenticity and innovation to every market we serve.
+            </p>
+        </div>
+    </div>
+
+    <!-- Rice Export Section -->
+    <div class="container-fluid py-5">
+        <div class="container text-center">
+            <div class="text-center mx-auto wow fadeIn" data-wow-delay="0.1s" style="max-width: 650px;">
+                <p class="section-title bg-white text-center text-primary px-3">Our Products</p>
+                <h1 class="display-6 mb-4 text-secondary px-3">Our Rice Export</h1>
+            </div>
+            <p class="premium-paragraph text-center mt-5">
+                At SSG Bio Products & Spirits Pvt. Ltd., we take pride in being a leading exporter of premium-quality rice, delivering the finest Basmati, Non-Basmati, Jasmine, Brown, and Broken Rice to global markets. Sourced from the most fertile regions of India, our rice is meticulously processed to ensure superior aroma, taste, and texture. With a commitment to excellence, sustainability, and timely delivery, we bring the authentic taste of India to plates worldwide.
+            </p>
+        </div>
+    </div>
+
+   <!-- Interactive Rice Section -->
+<div class="container rice-section d-flex align-items-center justify-content-center my-2 wow fadeInRight">
+    <div class="image-box">
+        <img id="riceImage" src="img/34.jpg" alt="Rice Variety" style="max-width:300px; border-radius:12px;">
+    </div>
+    <div class="info-box ms-2"> <!-- reduced space -->
+        <h2 id="riceTitle">Non Basmati Rice</h2>
+        <p id="riceDesc">
+            A staple for households and food industries, our non-basmati rice is known for its versatility, affordability, and consistent quality.
+        </p>
+        <ul id="riceList">
+            <li>Raw Rice</li>
+            <li>Parboiled Rice</li>
+        </ul>
+    </div>
+</div>
+<style>
+    .rice-section .image-box {
+    margin-right: 8px;  /* very small gap */
+}
+
+.rice-section .info-box {
+    margin-left: 8px;   /* keeps text from sticking */
+}
+
+</style>
+
+        <!-- Tabs -->
+        <div class="tabs text-center my-4">
+            <button class="tab-btn active" onclick="changeRice('nonBasmati')">Non Basmati Rice</button>
+            <button class="tab-btn" onclick="changeRice('basmati')">Basmati Rice</button>
+            <button class="tab-btn" onclick="changeRice('broken')">Broken Rice</button>
+            <button class="tab-btn" onclick="changeRice('brown')">Brown Rice</button>
+            <button class="tab-btn" onclick="changeRice('jasmine')">Jasmine Rice</button>
+        </div>
+
+        <style>
+        .rice-section {
+        gap: 20px;
+        }
+
+        .info-box {
+            gap: 10px;
+        }
+        .tabs .tab-btn {
+        margin: 5px;
+        padding: 10px 20px;
+        border: none;
+        background: #eee;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        }
+        .tabs .tab-btn.active {
+        background: #007bff;
+        color: #fff;
+        }
+        </style>
+
+<script>
+function changeRice(type) {
+    const riceData = {
+        nonBasmati: {
+            img: "img/34.jpg",
+            title: "Non Basmati Rice",
+            desc: "A staple for households and food industries, our non-basmati rice is known for its versatility, affordability, and consistent quality.",
+            list: ["Raw Rice", "Parboiled Rice"]
+        },
+        basmati: {
+            img: "img/35.jpg",
+            title: "Basmati Rice",
+            desc: "Long-grained, aromatic basmati rice known worldwide for its exquisite fragrance and delicate taste.",
+            list: ["1121 Basmati", "Pusa Basmati", "Traditional Basmati"]
+        },
+        broken: {
+            img: "img/36.jpg",
+            title: "Broken Rice",
+            desc: "An affordable and nutritious choice widely used in breweries, feed, and daily meals.",
+            list: ["25% Broken", "50% Broken", "100% Broken"]
+        },
+        brown: {
+            img: "img/37.jpg",
+            title: "Brown Rice",
+            desc: "A healthy whole-grain rice variety rich in fiber, vitamins, and minerals.",
+            list: ["Organic Brown Rice", "Parboiled Brown Rice"]
+        },
+        jasmine: {
+            img: "img/38.jpg",
+            title: "Jasmine Rice",
+            desc: "Fragrant Thai-origin rice with a soft, sticky texture when cooked.",
+            list: ["White Jasmine Rice", "Brown Jasmine Rice"]
+        }
+    };
+
+    // update content
+    document.getElementById("riceImage").src = riceData[type].img;
+    document.getElementById("riceTitle").innerText = riceData[type].title;
+    document.getElementById("riceDesc").innerText = riceData[type].desc;
+
+    // update list
+    const listContainer = document.getElementById("riceList");
+    listContainer.innerHTML = "";
+    riceData[type].list.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        listContainer.appendChild(li);
+    });
+
+    // update active button
+    document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.remove("active"));
+    event.target.classList.add("active");
+}
+</script>
+
+
+<!-- Products Start -->
+<div class="container-fluid py-5">
+  <div class="container">
+    <div class="text-center mx-auto wow fadeIn" data-wow-delay="0.1s" style="max-width: 650px;">
+      <p class="section-title bg-white text-center text-primary px-3">Our Products</p>
+      <h1 class="display-6 mb-4 text-center text-secondary px-3">Grains</h1>
+    </div>
+
+    <div class="row g-4">
+      <!-- Product Item -->
+      <div class="col-md-6 col-lg-4 wow fadeInRight" data-wow-delay="0.1s">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/39.jpg" alt="Wheat">
+            <div class="overlay"></div>
+            <span class="tag">Wheat</span>
+          </div>
+          <div class="product-info">
+            <h3>Wheat</h3>
+            <p>Wheat is a cereal grain that is a member of the grass family, Poaceae. It is a major source of carbohydrates, energy, protein, vitamins, fiber, and phytochemicals.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Item -->
+      <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/40.jpg" alt="Maize">
+            <div class="overlay"></div>
+            <span class="tag">Maize</span>
+          </div>
+          <div class="product-info">
+            <h3>Maize</h3>
+            <p>Maize, also known as corn, is a cereal grain that is grown around the world. It is used as food and fodder, and is the second most-produced grain in the world.</p>
+          </div>
+        </div>
+      </div>
+      <!-- Product Item -->
+      <div class="col-md-6 col-lg-4 wow fadeInLeft" data-wow-delay="0.5s">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="img/41.jpg" alt="Malt">
+            <div class="overlay"></div>
+            <span class="tag">Malt</span>
+          </div>
+          <div class="product-info">
+            <h3>Malt</h3>
+            <p>Malt is a germinated cereal grain, usually barley. It is widely used in brewing, distilling, and food production, adding flavor, color, and nutrition to a variety of products.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Products End -->
+
+<style>
+/* Product Card */
+.product-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Product Image */
+.product-img {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 3px solid #eee;
+}
+
+.product-img img {
+  width: 100%;
+  height: auto; /* Preserve original image ratio */
+  display: block;
+  transition: transform 0.6s ease;
+  border-radius: 12px 12px 0 0;
+}
+
+.product-card:hover .product-img img {
+  transform: scale(1.1) rotate(1deg);
+}
+
+/* Overlay Glass Effect */
+.product-img .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, rgba(0,0,0,0.1), rgba(0,0,0,0.25));
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  border-radius: 12px 12px 0 0;
+}
+
+.product-card:hover .overlay {
+  opacity: 1;
+}
+
+/* Floating Tag */
+.tag {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+}
+
+/* Product Info */
+.product-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.product-info h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c2c54;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+</style>
+
+<!-- Circle Swap Photo Gallery Start -->
+<div class="container-fluid py-5 wow zoomIn">
+  <div class="container text-center">
+    <div class="text-center mx-auto mb-5" style="max-width: 650px;">
+      <p class="section-title bg-white text-center text-primary px-3">Our Products</p>
+      <h1 class="display-6 text-secondary px-3">Coconut Products</h1>
+    </div>
+
+    <div class="circle-gallery">
+      <!-- Circle Item -->
+      <div class="circle-item">
+        <div class="circle-inner">
+          <img src="img/44.jpg" alt="Coconut Cream">
+        </div>
+        <p class="circle-caption">Coconut Cream</p>
+      </div>
+
+      <!-- Circle Item -->
+      <div class="circle-item">
+        <div class="circle-inner">
+          <img src="img/45.jpg" alt="Coconut Milk Powder">
+        </div>
+        <p class="circle-caption">Coconut Milk Powder</p>
+      </div>
+
+      <!-- Circle Item -->
+      <div class="circle-item">
+        <div class="circle-inner">
+          <img src="img/46.jpg" alt="Desicated Coconut">
+        </div>
+        <p class="circle-caption">Desicated Coconut</p>
+      </div>
+
+      <!-- Circle Item -->
+      <div class="circle-item">
+        <div class="circle-inner">
+          <img src="img/47.jpg" alt="Coconut Sugar">
+        </div>
+        <p class="circle-caption">Coconut Sugar</p>
+      </div>
+      <div class="circle-item">
+        <div class="circle-inner">
+          <img src="img/48.jpg" alt="Coconut Butter">
+        </div>
+        <p class="circle-caption">Coconut Butter</p>
+      </div>
+      <div class="circle-item">
+        <div class="circle-inner">
+          <img src="img/49.jpg" alt="Coconut Oil">
+        </div>
+        <p class="circle-caption">Coconut Oil</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Circle Swap Photo Gallery End -->
+
+<style>
+/* Circle Gallery Layout */
+.circle-gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* Circle Items */
+.circle-item {
+  width: 180px;
+  text-align: center;
+  transition: transform 0.5s ease;
+}
+
+.circle-item:hover {
+  transform: translateX(20px); /* Move whole block to the right */
+}
+
+/* Circle Images */
+.circle-inner {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  margin: 0 auto;
+}
+
+.circle-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Caption */
+.circle-caption {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #444;
+}
+</style>
+
+
+<!-- Products Start -->
+<div class="container-fluid py-5">
+  <div class="container">
+    <div class="text-center mx-auto wow fadeIn" data-wow-delay="0.1s" style="max-width: 650px;">
+      <p class="section-title bg-white text-center text-primary px-3">Our Products</p>
+      <h1 class="display-6 mb-4 text-center text-secondary px-3">Extract & Powder</h1>
+    </div>
+  
+    <div class="row g-4 justify-content-center text-center">
+  <!-- Product Item -->
+  <div class="col-md-6 col-lg-4 wow fadeInRight" data-wow-delay="0.1s">
+    <div class="product-card mx-auto">
+      <div class="product-img">
+        <img src="img/42.jpg" alt="Cocoa Powder">
+        <div class="overlay"></div>
+        <span class="tag">Cocoa Powder</span>
+      </div>
+      <div class="product-info">
+        <h3>Cocoa Powder</h3>
+        <p>A rich and aromatic cocoa powder, perfect for baking, beverages, and confections.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Item -->
+  <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
+    <div class="product-card mx-auto">
+      <div class="product-img">
+        <img src="img/43.jpg" alt="Cocoa Beans Roasted">
+        <div class="overlay"></div>
+        <span class="tag">Cocoa Beans Roasted</span>
+      </div>
+      <div class="product-info">
+        <h3>Cocoa Beans Roasted</h3>
+        <p>High-quality roasted cocoa beans, carefully selected for chocolate-making and specialty applications.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+<!-- Products End -->
+
+<style>
+/* Product Card */
+.product-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Product Image */
+.product-img {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 3px solid #eee;
+}
+
+.product-img img {
+  width: 100%;
+  height: auto; /* Preserve original image ratio */
+  display: block;
+  transition: transform 0.6s ease;
+  border-radius: 12px 12px 0 0;
+}
+
+.product-card:hover .product-img img {
+  transform: scale(1.1) rotate(1deg);
+}
+
+/* Overlay Glass Effect */
+.product-img .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, rgba(0,0,0,0.1), rgba(0,0,0,0.25));
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  border-radius: 12px 12px 0 0;
+}
+
+.product-card:hover .overlay {
+  opacity: 1;
+}
+
+/* Floating Tag */
+.tag {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+}
+
+/* Product Info */
+.product-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.product-info h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2c2c54;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+</style>
+
+    <!-- Footer -->
+    <div class="container-fluid footer py-5 wow fadeInDown" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="row g-5 py-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Our Office</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Ashok Nagar, Bengaluru, Karnataka - 560025</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>72009 52546</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@ssgbioproducts.com</p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-primary me-2" href=""><i class="fab fa-x-twitter"></i></a>
+                        <a class="btn btn-square btn-primary me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-primary me-2" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-primary me-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Quick Links</h4>
+                    <a class="btn btn-link" href="">About Us</a>
+                    <a class="btn btn-link" href="">Contact Us</a>
+                    <a class="btn btn-link" href="">Our Services</a>
+                    <a class="btn btn-link" href="">Terms & Condition</a>
+                    <a class="btn btn-link" href="">Support</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Business Hours</h4>
+                    <p class="mb-1">Monday - Saturday</p>
+                    <h6 class="text-light">10:00 am - 06:00 pm</h6>
+                    <p class="mb-1">Sunday</p>
+                    <h6 class="text-light">Closed</h6>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Gallery</h4>
+                    <div class="row g-2">
+                        <div class="col-4"><img class="img-fluid w-100" src="img/donation-1.jpg" alt=""></div>
+                        <div class="col-4"><img class="img-fluid w-100" src="img/donation-2.jpg" alt=""></div>
+                        <div class="col-4"><img class="img-fluid w-100" src="img/donation-3.jpg" alt=""></div>
+                        <div class="col-4"><img class="img-fluid w-100" src="img/carousel-1.jpg" alt=""></div>
+                        <div class="col-4"><img class="img-fluid w-100" src="img/carousel-2.jpg" alt=""></div>
+                        <div class="col-4"><img class="img-fluid w-100" src="img/donation-1.jpg" alt=""></div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright pt-5">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="fw-semi-bold" href="#">Your Site Name</a>, All Right Reserved.
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        Designed By <a class="fw-semi-bold" href="https://seamlessspecialitygroups.com/">SSG Groups</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
+    

@@ -1,0 +1,385 @@
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: #222;
+    }
+
+    .section-container {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .section-container h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #4a2c2a;
+      margin-bottom: 10px;
+    }
+
+    .section-container p {
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 50px;
+    }
+
+    .accordion-gallery {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .accordion-item {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+      height: 360px;
+      overflow: hidden;
+      border-radius: 16px;
+      cursor: pointer;
+      transition: flex 0.5s ease;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .accordion-item img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      top: 0;
+      left: 0;
+      transition: transform 0.5s ease;
+    }
+
+    .accordion-item:hover img {
+      transform: scale(1.1);
+    }
+
+    .accordion-item.active {
+      flex: 2;
+    }
+
+    .item-info {
+      position: relative;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      width: 100%;
+      padding: 15px;
+      text-align: center;
+      font-size: 1.1rem;
+      z-index: 2;
+      transition: background 0.3s ease;
+    }
+
+    .accordion-item:hover .item-info {
+      background: rgba(0, 0, 0, 0.8);
+    }
+  </style>
+
+  <section class="section-container">
+    <h2>Vanilla Extract</h2>
+    <p>Pure vanilla in multiple forms, delivering an intense and authentic flavor experience</p>
+
+    <div class="accordion-gallery">
+      <div class="accordion-item active">
+        <img src="img/vanilla-powder.jpg" alt="Vanilla Powder">
+        <div class="item-info">Vanilla Powder</div>
+      </div>
+      <div class="accordion-item">
+        <img src="img/vanilla-seeds.jpg" alt="Vanilla Seeds">
+        <div class="item-info">Vanilla Seeds</div>
+      </div>
+      <div class="accordion-item">
+        <img src="img/vanilla-pods.jpg" alt="Vanilla Pods">
+        <div class="item-info">Vanilla Pods</div>
+      </div>
+      <div class="accordion-item">
+        <img src="img/vanilla-extract.jpg" alt="Vanilla Extract">
+        <div class="item-info">Vanilla Extract</div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const items = document.querySelectorAll(".accordion-item");
+
+    items.forEach((item) => {
+      item.addEventListener("mouseenter", () => {
+        items.forEach((el) => el.classList.remove("active"));
+        item.classList.add("active");
+      });
+    });
+  </script>
+
+
+
+                <section class="section-container">
+                <h2>Vanilla Extract</h2>
+                <p>Pure vanilla in multiple forms, delivering an intense and authentic flavor experience</p>
+
+                <div class="accordion-gallery">
+                <div class="accordion-item active">
+                    <img src="img/Site Images/food1.jpg" alt="Vanilla Powder">
+                    <div class="item-info">Vanilla Powder</div>
+                </div>
+                <div class="accordion-item">
+                    <img src="img/Site Images/food2.jpg" alt="Vanilla Seeds">
+                    <div class="item-info">Vanilla Seeds</div>
+                </div>
+                <div class="accordion-item">
+                    <img src="img/Site Images/food3.jpg" alt="Vanilla Pods">
+                    <div class="item-info">Vanilla Pods</div>
+                </div>
+                <div class="accordion-item">
+                    <img src="img/Site Images/food4.jpg" alt="Vanilla Extract">
+                    <div class="item-info">Vanilla Extract</div>
+                </div>
+                </div>
+            </section>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: #222;
+    }
+
+    .section-container {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .section-container h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #4a2c2a;
+      margin-bottom: 10px;
+    }
+
+    .section-container p {
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 50px;
+    }
+
+    .accordion-gallery {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .accordion-item {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+      height: 360px;
+      overflow: hidden;
+      border-radius: 16px;
+      cursor: pointer;
+      transition: flex 0.5s ease;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .accordion-item img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      top: 0;
+      left: 0;
+      transition: transform 0.5s ease;
+    }
+
+    .accordion-item:hover img {
+      transform: scale(1.1);
+    }
+
+    .accordion-item.active {
+      flex: 2;
+    }
+
+    .item-info {
+      position: relative;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      width: 100%;
+      padding: 15px;
+      text-align: center;
+      font-size: 1.1rem;
+      z-index: 2;
+      transition: background 0.3s ease;
+    }
+
+    .accordion-item:hover .item-info {
+      background: rgba(0, 0, 0, 0.8);
+    }
+  </style>
+   <script>
+    const items = document.querySelectorAll(".accordion-item");
+
+    items.forEach((item) => {
+      item.addEventListener("mouseenter", () => {
+        items.forEach((el) => el.classList.remove("active"));
+        item.classList.add("active");
+      });
+    });
+  </script>
+
+
+
+fa-map-marker-alt
+
+
+                <section class="section-container">
+                <h2>Vanilla Extract</h2>
+                <p>Pure vanilla in multiple forms, delivering an intense and authentic flavor experience</p>
+
+                <div class="flip-gallery">
+                    <div class="flip-item">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                        <img src="img/Site Images/food1.jpg" alt="Vanilla Powder">
+                        </div>
+                        <div class="flip-back">
+                        <h3>Vanilla Powder</h3>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="flip-item">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                        <img src="img/Site Images/food2.jpg" alt="Vanilla Seeds">
+                        </div>
+                        <div class="flip-back">
+                        <h3>Vanilla Seeds</h3>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="flip-item">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                        <img src="img/Site Images/food3.jpg" alt="Vanilla Pods">
+                        </div>
+                        <div class="flip-back">
+                        <h3>Vanilla Pods</h3>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="flip-item">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                        <img src="img/Site Images/food4.jpg" alt="Vanilla Extract">
+                        </div>
+                        <div class="flip-back">
+                        <h3>Vanilla Extract</h3>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </section>
+
+            <style>
+            body {
+                font-family: "Poppins", sans-serif;
+                margin: 0;
+                padding: 0;
+                background: #fff;
+                color: #222;
+            }
+
+            .section-container {
+                text-align: center;
+                padding: 100px 50px;
+            }
+
+            .section-container h2 {
+                font-size: 2.5rem;
+                font-weight: 700;
+                color: #4a2c2a;
+                margin-bottom: 10px;
+            }
+
+            .section-container p {
+                font-size: 1.1rem;
+                color: #555;
+                margin-bottom: 50px;
+            }
+
+            .flip-gallery {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                flex-wrap: wrap;
+            }
+
+            .flip-item {
+                background: transparent;
+                width: 240px;
+                height: 240px;
+                perspective: 1000px; /* Enables 3D flip */
+                cursor: pointer;
+            }
+
+            .flip-inner {
+                position: relative;
+                width: 100%;
+                height: 100%;
+                text-align: center;
+                transition: transform 0.8s;
+                transform-style: preserve-3d;
+            }
+
+            .flip-item.flipped .flip-inner {
+                transform: rotateY(180deg);
+            }
+
+            .flip-front, .flip-back {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                backface-visibility: hidden;
+                border-radius: 12px;
+                overflow: hidden;
+            }
+
+            .flip-front img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .flip-back {
+                background: #4a2c2a;
+                color: white;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transform: rotateY(180deg);
+                font-size: 1.3rem;
+                font-weight: 600;
+            }
+            </style>
+
+            <script>
+            const flipItems = document.querySelectorAll(".flip-item");
+
+            flipItems.forEach((item) => {
+                item.addEventListener("click", () => {
+                item.classList.toggle("flipped");
+                });
+            });
+            </script>

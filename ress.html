@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rice Varieties</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fafafa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 50px auto;
+      display: flex;
+      gap: 40px;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .image-box {
+      flex: 1;
+      position: relative;
+    }
+
+    .image-box img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      transition: transform 0.5s ease, opacity 0.5s ease;
+    }
+
+    .info-box {
+      flex: 1;
+    }
+
+    .info-box h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #4b2e1d;
+    }
+
+    .info-box p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .info-box ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .info-box li {
+      margin: 10px 0;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+    }
+
+    .info-box li::before {
+      content: "🌿";
+      margin-right: 8px;
+      color: green;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #eee;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .tab-btn.active {
+      background: #fcd34d;
+      color: #111;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transform: translateY(-3px);
+    }
+
+    .tab-btn:hover {
+      background: #ffe58f;
+    }
+
+    @media(max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="image-box">
+      <img id="riceImage" src="non-basmati.jpg" alt="Rice Variety">
+    </div>
+    <div class="info-box">
+      <h2 id="riceTitle">Non Basmati Rice</h2>
+      <p id="riceDesc">A staple for households and food industries, our non-basmati rice is known for its versatility, affordability, and consistent quality.</p>
+      <ul id="riceList">
+        <li>Raw Rice</li>
+        <li>Parboiled Rice</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="changeRice('nonBasmati')">Non Basmati Rice</button>
+    <button class="tab-btn" onclick="changeRice('basmati')">Basmati Rice</button>
+    <button class="tab-btn" onclick="changeRice('broken')">Broken Rice</button>
+    <button class="tab-btn" onclick="changeRice('brown')">Brown Rice</button>
+    <button class="tab-btn" onclick="changeRice('jasmine')">Jasmine Rice</button>
+  </div>
+
+  <script>
+    const riceData = {
+      nonBasmati: {
+        img: "non-basmati.jpg",
+        title: "Non Basmati Rice",
+        desc: "A staple for households and food industries, our non-basmati rice is known for its versatility, affordability, and consistent quality.",
+        list: ["Raw Rice", "Parboiled Rice"]
+      },
+      basmati: {
+        img: "basmati.jpg",
+        title: "Basmati Rice",
+        desc: "Long-grained and aromatic, basmati rice is prized for its delicate fragrance, fluffy texture, and delicious taste.",
+        list: ["Traditional Basmati", "1121 Basmati", "Pusa Basmati"]
+      },
+      broken: {
+        img: "broken.jpg",
+        title: "Broken Rice",
+        desc: "Economical and widely used in food industries, broken rice is ideal for animal feed, breweries, and daily cooking.",
+        list: ["100% Broken", "50% Broken"]
+      },
+      brown: {
+        img: "brown.jpg",
+        title: "Brown Rice",
+        desc: "A healthy and nutritious option, brown rice is rich in fiber and essential nutrients, making it perfect for health-conscious diets.",
+        list: ["Short Grain Brown Rice", "Long Grain Brown Rice"]
+      },
+      jasmine: {
+        img: "jasmine.jpg",
+        title: "Jasmine Rice",
+        desc: "Known for its fragrant aroma and soft, sticky texture, jasmine rice is a popular choice in Southeast Asian cuisine.",
+        list: ["Thai Jasmine Rice", "Premium Jasmine Rice"]
+      }
+    };
+
+    function changeRice(type) {
+      const rice = riceData[type];
+      document.getElementById("riceImage").style.opacity = 0;
+
+      setTimeout(() => {
+        document.getElementById("riceImage").src = rice.img;
+        document.getElementById("riceTitle").textContent = rice.title;
+        document.getElementById("riceDesc").textContent = rice.desc;
+
+        const listEl = document.getElementById("riceList");
+        listEl.innerHTML = "";
+        rice.list.forEach(item => {
+          const li = document.createElement("li");
+          li.textContent = item;
+          listEl.appendChild(li);
+        });
+
+        document.getElementById("riceImage").style.opacity = 1;
+      }, 400);
+
+      document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.remove("active"));
+      event.target.classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
